@@ -33,7 +33,7 @@ REGION = {  # warna wilayah; dipakai di bar, nomor kartu, dan pin peta
     "ASIA":         (46, 107, 79),
     "ASIA-PACIFIC": (122, 92, 0),
     "AMERICAS":     (107, 74, 140),
-    "OCEANIA":      (46, 125, 138),
+    "OCEANIA":      (36, 100, 112),
     "AFRICA":       (154, 90, 18),
 }
 
